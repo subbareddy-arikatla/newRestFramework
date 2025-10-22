@@ -1,0 +1,153 @@
+[
+  {
+    "email": "john.smith@example.com",
+     "username": "johnsmith",
+      "role": "ADMIN", 
+      "approved": true, 
+      "password": "Test@123"
+    },
+  {
+    "email": "emily.jones@example.com",
+     "username": "emilyj",
+      "role": "STUDENT", 
+      "approved": false,
+       "password": "Test@123"
+    },
+  {
+    "email": "michael.brown@example.com", 
+    "username": "mikebrown",
+     "role": "STUDENT",
+      "approved": true,
+       "password": "Test@123"
+    },
+  {"email": "sarah.davis@example.com",
+   "username": "sarahd",
+    "role": "STUDENT",
+     "approved": false,
+      "password": "Test@123"
+    },
+  {"email": "david.wilson@example.com",
+   "username": "davidw",
+    "role": "STUDENT",
+     "approved": false,
+      "password": "Test@123"
+    },
+  {"email": "laura.martin@example.com", 
+  "username": "lauram",
+   "role": "STUDENT", 
+   "approved": true, 
+   "password": "Test@123"
+},
+  {"email": "robert.moore@example.com", 
+  "username": "robmoore", 
+  "role": "STUDENT",
+   "approved": false, 
+   "password": "Test@123"
+},
+  {
+    "email": "linda.taylor@example.com", 
+  "username": "lindat",
+   "role": "STUDENT",
+    "approved": true,
+     "password": "Test@123"
+    },
+  {
+    "email": "james.anderson@example.com", 
+  "username": "jamesa", 
+  "role": "ADMIN", 
+  "approved": true,
+   "password": "Test@123"
+},
+  {
+    "email": "patricia.thomas@example.com",
+   "username": "patriciat",
+    "role": "STUDENT", 
+    "approved": false,
+     "password": "Test@123"
+    },
+  {"email": "charles.jackson@example.com",
+   "username": "charlesj",
+    "role": "STUDENT",
+     "approved": true, 
+     "password": "Test@123"
+    },
+  {
+    "email": "barbara.white@example.com",
+   "username": "barbaraw",
+    "role": "STUDENT", 
+    "approved": true, 
+    "password": "Test@123"
+},
+  {
+    "email": "daniel.harris@example.com",
+   "username": "danielh",
+    "role": "ADMIN", 
+    "approved": true,
+     "password": "Test@123"
+    },
+  {
+    "email": "jennifer.clark@example.com", 
+  "username": "jclark", 
+  "role": "STUDENT", 
+  "approved": false, 
+  "password": "Test@123"
+},
+  {
+    "email": "paul.lewis@example.com",
+   "username": "paullew", 
+   "role": "STUDENT", 
+   "approved": true, 
+   "password": "Test@123"
+},
+  {
+    "email": "elizabeth.robinson@example.com", 
+  "username": "elirobin", 
+  "role": "STUDENT", 
+  "approved": true, 
+  "password": "Test@123"
+},
+  {
+    "email": "mark.walker@example.com",
+   "username": "markw", 
+   "role": "ADMIN", 
+   "approved": true,
+    "password": "Test@123"
+},
+  {"email": "susan.hall@example.com", "username": "susanh", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "steven.young@example.com", "username": "steveny", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "karen.king@example.com", "username": "karenk", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "brian.wright@example.com", "username": "brianw", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "nancy.scott@example.com", "username": "nancys", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "kevin.green@example.com", "username": "keving", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "lisa.adams@example.com", "username": "lisaa", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "edward.baker@example.com", "username": "edwardb", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "sandra.nelson@example.com", "username": "sandran", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "jason.carter@example.com", "username": "jasonc", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "michelle.mitchell@example.com", "username": "michellem", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "anthony.perez@example.com", "username": "anthonyp", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "rebecca.rodriguez@example.com", "username": "rebeccar", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "joseph.walker@example.com", "username": "josephw", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "laura.hughes@example.com", "username": "laurah", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "andrew.bell@example.com", "username": "andrewb", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "katherine.cox@example.com", "username": "kathc", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "ryan.ward@example.com", "username": "ryanw", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "heather.morgan@example.com", "username": "heatherm", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "christopher.russell@example.com", "username": "chriss", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "melissa.cooper@example.com", "username": "melissac", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "patrick.richardson@example.com", "username": "patrickr", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "megan.cook@example.com", "username": "meganc", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "brian.morgan@example.com", "username": "brianm", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "stephanie.bailey@example.com", "username": "stephb", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "ryan.henderson@example.com", "username": "ryanh", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "victoria.reed@example.com", "username": "victoriar", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "eric.morris@example.com", "username": "ericm", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "ashley.rogers@example.com", "username": "ashleyr", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "justin.morgan@example.com", "username": "justinm", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "christina.price@example.com", "username": "christinap", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "joshua.hughes@example.com", "username": "joshuah", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "amanda.wood@example.com", "username": "amandaw", "role": "STUDENT", "approved": false, "password": "Test@123"},
+  {"email": "nicholas.bennett@example.com", "username": "nicholasb", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "lauren.gray@example.com", "username": "laureng", "role": "STUDENT", "approved": true, "password": "Test@123"},
+  {"email": "tyler.brooks@example.com", "username": "tylerb", "role": "ADMIN", "approved": true, "password": "Test@123"},
+  {"email": "samantha.kelly@example.com", "username": "samanthak", "role": "STUDENT", "approved": false, "password": "Test@123"}
+]
